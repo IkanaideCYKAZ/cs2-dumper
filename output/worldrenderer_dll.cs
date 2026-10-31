@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-09-25 21:58:33.291203900 UTC
+// 2026-10-30 09:23:07.316567900 UTC
 
 namespace CS2Dumper.Schemas {
     // Module: worldrenderer.dll

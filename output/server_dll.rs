@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-09-25 21:58:33.291203900 UTC
+// 2026-10-30 09:23:07.316567900 UTC
 
 #![allow(non_upper_case_globals, non_camel_case_types, non_snake_case, unused)]
 
@@ -7,7 +7,7 @@ pub mod cs2_dumper {
     pub mod schemas {
         // Module: server.dll
         // Class count: 969
-        // Enum count: 245
+        // Enum count: 243
         pub mod server_dll {
             // Alignment: 4
             // Member count: 4
@@ -476,20 +476,6 @@ pub mod cs2_dumper {
                 DURING_OUTRO = 0x4
             }
             // Alignment: 4
-            // Member count: 9
-            #[repr(u32)]
-            pub enum EInitSystemResult {
-                k_EInitSystemResult_Invalid = 0x0,
-                k_EInitSystemResult_Success = 0x1,
-                k_EInitSystemResult_None = 0x2,
-                k_EInitSystemResult_NotFound = 0x3,
-                k_EInitSystemResult_Existing = 0x4,
-                k_EInitSystemResult_FailedOpen = 0x5,
-                k_EInitSystemResult_Mismatch = 0x6,
-                k_EInitSystemResult_FailedInit = 0x7,
-                k_EInitSystemResult_Max = 0x8
-            }
-            // Alignment: 4
             // Member count: 5
             #[repr(u32)]
             pub enum soundcommands_t {
@@ -706,7 +692,7 @@ pub mod cs2_dumper {
                 k_EQuestType_RecurringMission = 0x2
             }
             // Alignment: 4
-            // Member count: 109
+            // Member count: 105
             #[repr(u32)]
             pub enum ECsgoGCMsg {
                 k_EMsgGCCStrike15_v2_Base = 0x238C,
@@ -796,13 +782,9 @@ pub mod cs2_dumper {
                 k_EMsgGCCStrike15_v2_ClientPerfReport = 0x23F2,
                 k_EMsgGCCStrike15_v2_GetEventFavorites_Response = 0x23F3,
                 k_EMsgGCCStrike15_v2_ClientRequestSouvenir = 0x23F4,
-                k_EMsgGCCStrike15_v2_GC2ClientRefuseSecureMode = 0x23F6,
-                k_EMsgGCCStrike15_v2_GC2ClientRequestValidation = 0x23F7,
                 k_EMsgGCCStrike15_v2_ClientRedeemMissionReward = 0x23F9,
                 k_EMsgGCCStrike15_ClientDeepStats = 0x23FA,
                 k_EMsgGCCStrike15_StartAgreementSessionInGame = 0x23FB,
-                k_EMsgGCCStrike15_v2_GC2ClientInitSystem = 0x23FC,
-                k_EMsgGCCStrike15_v2_GC2ClientInitSystem_Response = 0x23FD,
                 k_EMsgGCCStrike15_v2_PrivateQueues = 0x23FE,
                 k_EMsgGCCStrike15_v2_MatchListTournamentOperatorMgmt = 0x23FF,
                 k_EMsgGCCStrike15_v2_BetaEnrollment = 0x2401,
@@ -1325,7 +1307,7 @@ pub mod cs2_dumper {
                 k_EGCMsgLookupAccountFromInput = 0x42,
                 k_EGCMsgSendHTTPRequest = 0x43,
                 k_EGCMsgSendHTTPRequestResponse = 0x44,
-                k_EGCMsgPreTestSetup = 0x45,
+                k_EGCMsgPreTestSetup_DEPRECATED = 0x45,
                 k_EGCMsgRecordSupportAction = 0x46,
                 k_EGCMsgGetAccountDetails_DEPRECATED = 0x47,
                 k_EGCMsgReceiveInterAppMessage = 0x49,
@@ -1624,17 +1606,6 @@ pub mod cs2_dumper {
                 HULL_SMALL = 0x9,
                 NUM_HULLS = 0xA,
                 HULL_NONE = 0xB
-            }
-            // Alignment: 4
-            // Member count: 6
-            #[repr(u32)]
-            pub enum EUnlockStyle {
-                k_UnlockStyle_Succeeded = 0x0,
-                k_UnlockStyle_Failed_PreReq = 0x1,
-                k_UnlockStyle_Failed_CantAfford = 0x2,
-                k_UnlockStyle_Failed_CantCommit = 0x3,
-                k_UnlockStyle_Failed_CantLockCache = 0x4,
-                k_UnlockStyle_Failed_CantAffordAttrib = 0x5
             }
             // Alignment: 1
             // Member count: 3
@@ -3018,7 +2989,7 @@ pub mod cs2_dumper {
                 eWaitFacing = 0x3
             }
             // Alignment: 2
-            // Member count: 29
+            // Member count: 31
             #[repr(u16)]
             pub enum WeaponGameplayAnimState {
                 WPN_ANIMSTATE_UNINITIALIZED = 0x0,
@@ -3045,6 +3016,8 @@ pub mod cs2_dumper {
                 WPN_ANIMSTATE_SILENCER_REMOVE = 0x259,
                 WPN_ANIMSTATE_RELOAD = 0x320,
                 WPN_ANIMSTATE_RELOAD_OUTRO = 0x321,
+                WPN_ANIMSTATE_RELOAD_SILENT = 0x322,
+                WPN_ANIMSTATE_RELOAD_OUTRO_SILENT = 0x323,
                 WPN_ANIMSTATE_INSPECT = 0x3E8,
                 WPN_ANIMSTATE_INSPECT_OUTRO = 0x3E9,
                 WPN_ANIMSTATE_INVENTORY_UI_TUMBLE = 0x5DC,
@@ -3125,15 +3098,15 @@ pub mod cs2_dumper {
                 k_EMsgGCCraft = 0x3EA,
                 k_EMsgGCCraftResponse = 0x3EB,
                 k_EMsgGCDelete = 0x3EC,
-                k_EMsgGCVerifyCacheSubscription = 0x3ED,
+                k_EMsgGCVerifyCacheSubscription_DEPRECATED = 0x3ED,
                 k_EMsgGCNameItem = 0x3EE,
                 k_EMsgGCUnlockCrate_DEPRECATED = 0x3EF,
                 k_EMsgGCUnlockCrateResponse = 0x3F0,
-                k_EMsgGCPaintItem = 0x3F1,
-                k_EMsgGCPaintItemResponse = 0x3F2,
-                k_EMsgGCGoldenWrenchBroadcast = 0x3F3,
-                k_EMsgGCMOTDRequest = 0x3F4,
-                k_EMsgGCMOTDRequestResponse = 0x3F5,
+                k_EMsgGCPaintItem_DEPRECATED = 0x3F1,
+                k_EMsgGCPaintItemResponse_DEPRECATED = 0x3F2,
+                k_EMsgGCGoldenWrenchBroadcast_DEPRECATED = 0x3F3,
+                k_EMsgGCMOTDRequest_DEPRECATED = 0x3F4,
+                k_EMsgGCMOTDRequestResponse_DEPRECATED = 0x3F5,
                 k_EMsgGCAddItemToSocket_DEPRECATED = 0x3F6,
                 k_EMsgGCAddItemToSocketResponse_DEPRECATED = 0x3F7,
                 k_EMsgGCAddSocketToBaseItem_DEPRECATED = 0x3F8,
@@ -3143,59 +3116,59 @@ pub mod cs2_dumper {
                 k_EMsgGCNameBaseItemResponse = 0x3FC,
                 k_EMsgGCRemoveSocketItem_DEPRECATED = 0x3FD,
                 k_EMsgGCRemoveSocketItemResponse_DEPRECATED = 0x3FE,
-                k_EMsgGCCustomizeItemTexture = 0x3FF,
-                k_EMsgGCCustomizeItemTextureResponse = 0x400,
+                k_EMsgGCCustomizeItemTexture_DEPRECATED = 0x3FF,
+                k_EMsgGCCustomizeItemTextureResponse_DEPRECATED = 0x400,
                 k_EMsgGCUseItemRequest = 0x401,
                 k_EMsgGCUseItemResponse = 0x402,
                 k_EMsgGCGiftedItems_DEPRECATED = 0x403,
                 k_EMsgGCRemoveItemName = 0x406,
-                k_EMsgGCRemoveItemPaint = 0x407,
-                k_EMsgGCGiftWrapItem = 0x408,
-                k_EMsgGCGiftWrapItemResponse = 0x409,
-                k_EMsgGCDeliverGift = 0x40A,
-                k_EMsgGCDeliverGiftResponseGiver = 0x40B,
-                k_EMsgGCDeliverGiftResponseReceiver = 0x40C,
-                k_EMsgGCUnwrapGiftRequest = 0x40D,
-                k_EMsgGCUnwrapGiftResponse = 0x40E,
-                k_EMsgGCSetItemStyle = 0x40F,
-                k_EMsgGCUsedClaimCodeItem = 0x410,
+                k_EMsgGCRemoveItemPaint_DEPRECATED = 0x407,
+                k_EMsgGCGiftWrapItem_DEPRECATED = 0x408,
+                k_EMsgGCGiftWrapItemResponse_DEPRECATED = 0x409,
+                k_EMsgGCDeliverGift_DEPRECATED = 0x40A,
+                k_EMsgGCDeliverGiftResponseGiver_DEPRECATED = 0x40B,
+                k_EMsgGCDeliverGiftResponseReceiver_DEPRECATED = 0x40C,
+                k_EMsgGCUnwrapGiftRequest_DEPRECATED = 0x40D,
+                k_EMsgGCUnwrapGiftResponse_DEPRECATED = 0x40E,
+                k_EMsgGCSetItemStyle_DEPRECATED = 0x40F,
+                k_EMsgGCUsedClaimCodeItem_DEPRECATED = 0x410,
                 k_EMsgGCSortItems = 0x411,
                 k_EMsgGC_RevolvingLootList_DEPRECATED = 0x412,
-                k_EMsgGCLookupAccount = 0x413,
-                k_EMsgGCLookupAccountResponse = 0x414,
-                k_EMsgGCLookupAccountName = 0x415,
-                k_EMsgGCLookupAccountNameResponse = 0x416,
+                k_EMsgGCLookupAccount_DEPRECATED = 0x413,
+                k_EMsgGCLookupAccountResponse_DEPRECATED = 0x414,
+                k_EMsgGCLookupAccountName_DEPRECATED = 0x415,
+                k_EMsgGCLookupAccountNameResponse_DEPRECATED = 0x416,
                 k_EMsgGCUpdateItemSchema = 0x419,
-                k_EMsgGCRemoveCustomTexture = 0x41B,
-                k_EMsgGCRemoveCustomTextureResponse = 0x41C,
-                k_EMsgGCRemoveMakersMark = 0x41D,
-                k_EMsgGCRemoveMakersMarkResponse = 0x41E,
-                k_EMsgGCRemoveUniqueCraftIndex = 0x41F,
-                k_EMsgGCRemoveUniqueCraftIndexResponse = 0x420,
+                k_EMsgGCRemoveCustomTexture_DEPRECATED = 0x41B,
+                k_EMsgGCRemoveCustomTextureResponse_DEPRECATED = 0x41C,
+                k_EMsgGCRemoveMakersMark_DEPRECATED = 0x41D,
+                k_EMsgGCRemoveMakersMarkResponse_DEPRECATED = 0x41E,
+                k_EMsgGCRemoveUniqueCraftIndex_DEPRECATED = 0x41F,
+                k_EMsgGCRemoveUniqueCraftIndexResponse_DEPRECATED = 0x420,
                 k_EMsgGCSaxxyBroadcast = 0x421,
                 k_EMsgGCBackpackSortFinished = 0x422,
-                k_EMsgGCCollectItem = 0x425,
+                k_EMsgGCCollectItem_DEPRECATED = 0x425,
                 k_EMsgGCItemAcknowledged__DEPRECATED = 0x426,
                 k_EMsgGC_ReportAbuse = 0x429,
                 k_EMsgGC_ReportAbuseResponse = 0x42A,
                 k_EMsgGCNameItemNotification = 0x42C,
-                k_EMsgGCApplyConsumableEffects = 0x42D,
+                k_EMsgGCApplyConsumableEffects_DEPRECATED = 0x42D,
                 k_EMsgGCConsumableExhausted = 0x42E,
                 k_EMsgGCShowItemsPickedUp = 0x42F,
-                k_EMsgGCClientDisplayNotification = 0x430,
-                k_EMsgGCApplyStrangePart = 0x431,
+                k_EMsgGCClientDisplayNotification_DEPRECATED = 0x430,
+                k_EMsgGCApplyStrangePart_DEPRECATED = 0x431,
                 k_EMsgGC_IncrementKillCountAttribute = 0x432,
                 k_EMsgGC_IncrementKillCountResponse = 0x433,
-                k_EMsgGCApplyPennantUpgrade = 0x434,
+                k_EMsgGCApplyPennantUpgrade_DEPRECATED = 0x434,
                 k_EMsgGCSetItemPositions = 0x435,
-                k_EMsgGCApplyEggEssence = 0x436,
-                k_EMsgGCNameEggEssenceResponse = 0x437,
-                k_EMsgGCPaintKitItem = 0x438,
-                k_EMsgGCPaintKitBaseItem = 0x439,
-                k_EMsgGCPaintKitItemResponse = 0x43A,
+                k_EMsgGCApplyEggEssence_DEPRECATED = 0x436,
+                k_EMsgGCNameEggEssenceResponse_DEPRECATED = 0x437,
+                k_EMsgGCPaintKitItem_DEPRECATED = 0x438,
+                k_EMsgGCPaintKitBaseItem_DEPRECATED = 0x439,
+                k_EMsgGCPaintKitItemResponse_DEPRECATED = 0x43A,
                 k_EMsgGCGiftedItems = 0x43B,
-                k_EMsgGCUnlockItemStyle = 0x43C,
-                k_EMsgGCUnlockItemStyleResponse = 0x43D,
+                k_EMsgGCUnlockItemStyle_DEPRECATED = 0x43C,
+                k_EMsgGCUnlockItemStyleResponse_DEPRECATED = 0x43D,
                 k_EMsgGCApplySticker = 0x43E,
                 k_EMsgGCItemAcknowledged = 0x43F,
                 k_EMsgGCStatTrakSwap = 0x440,
@@ -3205,19 +3178,19 @@ pub mod cs2_dumper {
                 k_EMsgGCCasketItemAdd = 0x444,
                 k_EMsgGCCasketItemExtract = 0x445,
                 k_EMsgGCCasketItemLoadContents = 0x446,
-                k_EMsgGCServerBrowser_FavoriteServer = 0x641,
-                k_EMsgGCServerBrowser_BlacklistServer = 0x642,
-                k_EMsgGCServerRentalsBase = 0x6A4,
-                k_EMsgGCItemPreviewCheckStatus = 0x6A5,
-                k_EMsgGCItemPreviewStatusResponse = 0x6A6,
-                k_EMsgGCItemPreviewRequest = 0x6A7,
-                k_EMsgGCItemPreviewRequestResponse = 0x6A8,
-                k_EMsgGCItemPreviewExpire = 0x6A9,
-                k_EMsgGCItemPreviewExpireNotification = 0x6AA,
-                k_EMsgGCItemPreviewItemBoughtNotification = 0x6AB,
+                k_EMsgGCServerBrowser_FavoriteServer_DEPRECATED = 0x641,
+                k_EMsgGCServerBrowser_BlacklistServer_DEPRECATED = 0x642,
+                k_EMsgGCServerRentalsBase_DEPRECATED = 0x6A4,
+                k_EMsgGCItemPreviewCheckStatus_DEPRECATED = 0x6A5,
+                k_EMsgGCItemPreviewStatusResponse_DEPRECATED = 0x6A6,
+                k_EMsgGCItemPreviewRequest_DEPRECATED = 0x6A7,
+                k_EMsgGCItemPreviewRequestResponse_DEPRECATED = 0x6A8,
+                k_EMsgGCItemPreviewExpire_DEPRECATED = 0x6A9,
+                k_EMsgGCItemPreviewExpireNotification_DEPRECATED = 0x6AA,
+                k_EMsgGCItemPreviewItemBoughtNotification_DEPRECATED = 0x6AB,
                 k_EMsgGCDev_NewItemRequest = 0x7D1,
                 k_EMsgGCDev_NewItemRequestResponse = 0x7D2,
-                k_EMsgGCDev_PaintKitDropItem = 0x7D3,
+                k_EMsgGCDev_PaintKitDropItem_DEPRECATED = 0x7D3,
                 k_EMsgGCDev_SchemaReservationRequest = 0x7D4,
                 k_EMsgGCStoreGetUserData = 0x9C4,
                 k_EMsgGCStoreGetUserDataResponse = 0x9C5,
@@ -3227,8 +3200,8 @@ pub mod cs2_dumper {
                 k_EMsgGCStorePurchaseFinalizeResponse = 0x9C9,
                 k_EMsgGCStorePurchaseCancel = 0x9CA,
                 k_EMsgGCStorePurchaseCancelResponse = 0x9CB,
-                k_EMsgGCStorePurchaseQueryTxn = 0x9CC,
-                k_EMsgGCStorePurchaseQueryTxnResponse = 0x9CD,
+                k_EMsgGCStorePurchaseQueryTxn_DEPRECATED = 0x9CC,
+                k_EMsgGCStorePurchaseQueryTxnResponse_DEPRECATED = 0x9CD,
                 k_EMsgGCStorePurchaseInit = 0x9CE,
                 k_EMsgGCStorePurchaseInitResponse = 0x9CF,
                 k_EMsgGCBannedWordListRequest = 0x9D0,
@@ -4161,7 +4134,7 @@ pub mod cs2_dumper {
             // Parent: CBaseTrigger
             // Field count: 1
             pub mod CCSMinimapVolume {
-                pub const m_strMinimapName: usize = 0x9C8; // CUtlString
+                pub const m_strMinimapName: usize = 0x9E0; // CUtlString
             }
             // Parent: CBaseTrigger
             // Field count: 2
@@ -4788,7 +4761,7 @@ pub mod cs2_dumper {
             // Parent: None
             // Field count: 1
             pub mod CKnife {
-                pub const m_bFirstAttack: usize = 0x1270; // bool
+                pub const m_bFirstAttack: usize = 0x1280; // bool
             }
             // Parent: None
             // Field count: 0
@@ -5972,115 +5945,114 @@ pub mod cs2_dumper {
                 pub const m_WaitComplete: usize = 0xE0; // CPulse_ResumePoint
             }
             // Parent: CCSPlayerPawnBase
-            // Field count: 107
+            // Field count: 106
             pub mod CCSPlayerPawn {
-                pub const m_pBulletServices: usize = 0xE28; // CCSPlayer_BulletServices*
-                pub const m_pHostageServices: usize = 0xE30; // CCSPlayer_HostageServices*
-                pub const m_pBuyServices: usize = 0xE38; // CCSPlayer_BuyServices*
-                pub const m_pActionTrackingServices: usize = 0xE40; // CCSPlayer_ActionTrackingServices*
-                pub const m_pAimPunchServices: usize = 0xE48; // CCSPlayer_AimPunchServices*
-                pub const m_pRadioServices: usize = 0xE50; // CCSPlayer_RadioServices*
-                pub const m_pDamageReactServices: usize = 0xE58; // CCSPlayer_DamageReactServices*
-                pub const m_nCharacterDefIndex: usize = 0xE60; // uint16
-                pub const m_bHasFemaleVoice: usize = 0xE62; // bool
-                pub const m_strVOPrefix: usize = 0xE68; // CUtlString
-                pub const m_szLastPlaceName: usize = 0xE70; // char[18]
-                pub const m_bInHostageResetZone: usize = 0xF60; // bool
-                pub const m_bInBuyZone: usize = 0xF61; // bool
-                pub const m_TouchingBuyZones: usize = 0xF68; // CUtlVector<CHandle<CBaseEntity>>
-                pub const m_bWasInBuyZone: usize = 0xF80; // bool
-                pub const m_bInHostageRescueZone: usize = 0xF81; // bool
-                pub const m_bInBombZone: usize = 0xF82; // bool
-                pub const m_bWasInHostageRescueZone: usize = 0xF83; // bool
-                pub const m_iRetakesOffering: usize = 0xF84; // int32
-                pub const m_iRetakesOfferingCard: usize = 0xF88; // int32
-                pub const m_bRetakesHasDefuseKit: usize = 0xF8C; // bool
-                pub const m_bRetakesMVPLastRound: usize = 0xF8D; // bool
-                pub const m_iRetakesMVPBoostItem: usize = 0xF90; // int32
-                pub const m_RetakesMVPBoostExtraUtility: usize = 0xF94; // loadout_slot_t
-                pub const m_flHealthShotBoostExpirationTime: usize = 0xF98; // GameTime_t
-                pub const m_flLandingTimeSeconds: usize = 0xF9C; // float32
-                pub const m_bIsBuyMenuOpen: usize = 0xFA0; // bool
-                pub const m_lastLandTime: usize = 0xFD8; // GameTime_t
-                pub const m_bOnGroundLastTick: usize = 0xFDC; // bool
-                pub const m_iPlayerLocked: usize = 0xFE0; // int32
-                pub const m_flTimeOfLastInjury: usize = 0xFE8; // GameTime_t
-                pub const m_flNextSprayDecalTime: usize = 0xFEC; // GameTime_t
-                pub const m_bNextSprayDecalTimeExpedited: usize = 0xFF0; // bool
-                pub const m_nRagdollDamageBone: usize = 0xFF4; // int32
-                pub const m_vRagdollDamageForce: usize = 0xFF8; // Vector
-                pub const m_szRagdollDamageWeaponName: usize = 0x1004; // char[64]
-                pub const m_bRagdollDamageHeadshot: usize = 0x1044; // bool
-                pub const m_vRagdollServerOrigin: usize = 0x1048; // VectorWS
-                pub const m_EconGloves: usize = 0x1058; // CEconItemView
-                pub const m_nEconGlovesChanged: usize = 0x1440; // uint8
-                pub const m_vecCurrentMinimapVolumes: usize = 0x1448; // CUtlVector<CHandle<CCSMinimapVolume>>
-                pub const m_hActiveMinimapVolume: usize = 0x1460; // CHandle<CCSMinimapVolume>
-                pub const m_qDeathEyeAngles: usize = 0x1464; // QAngle
-                pub const m_bLeftHanded: usize = 0x1470; // bool
-                pub const m_fSwitchedHandednessTime: usize = 0x1474; // GameTime_t
-                pub const m_flViewmodelOffsetX: usize = 0x1478; // float32
-                pub const m_flViewmodelOffsetY: usize = 0x147C; // float32
-                pub const m_flViewmodelOffsetZ: usize = 0x1480; // float32
-                pub const m_flViewmodelFOV: usize = 0x1484; // float32
-                pub const m_bIsWalking: usize = 0x1488; // bool
-                pub const m_fLastGivenDefuserTime: usize = 0x148C; // float32
-                pub const m_fLastGivenBombTime: usize = 0x1490; // float32
-                pub const m_flDealtDamageToEnemyMostRecentTimestamp: usize = 0x1494; // float32
-                pub const m_iDisplayHistoryBits: usize = 0x1498; // uint32
-                pub const m_flLastAttackedTeammate: usize = 0x149C; // float32
-                pub const m_allowAutoFollowTime: usize = 0x14A0; // GameTime_t
-                pub const m_bResetArmorNextSpawn: usize = 0x14A4; // bool
-                pub const m_nLastKillerIndex: usize = 0x14A8; // CEntityIndex
-                pub const m_entitySpottedState: usize = 0x14B0; // EntitySpottedState_t
-                pub const m_nSpotRules: usize = 0x14C8; // int32
-                pub const m_bIsScoped: usize = 0x14CC; // bool
-                pub const m_bResumeZoom: usize = 0x14CD; // bool
-                pub const m_bIsDefusing: usize = 0x14CE; // bool
-                pub const m_bIsGrabbingHostage: usize = 0x14CF; // bool
-                pub const m_iBlockingUseActionInProgress: usize = 0x14D0; // CSPlayerBlockingUseAction_t
-                pub const m_flEmitSoundTime: usize = 0x14D4; // GameTime_t
-                pub const m_bInNoDefuseArea: usize = 0x14D8; // bool
-                pub const m_iBombSiteIndex: usize = 0x14DC; // CEntityIndex
-                pub const m_nWhichBombZone: usize = 0x14E0; // int32
-                pub const m_bInBombZoneTrigger: usize = 0x14E4; // bool
-                pub const m_bWasInBombZoneTrigger: usize = 0x14E5; // bool
-                pub const m_iShotsFired: usize = 0x14E8; // int32
-                pub const m_flFlinchStack: usize = 0x14EC; // float32
-                pub const m_flVelocityModifier: usize = 0x14F0; // float32
-                pub const m_vecTotalBulletForce: usize = 0x14F4; // Vector
-                pub const m_bWaitForNoAttack: usize = 0x1500; // bool
-                pub const m_ignoreLadderJumpTime: usize = 0x1504; // float32
-                pub const m_bKilledByHeadshot: usize = 0x1508; // bool
-                pub const m_LastHitBox: usize = 0x150C; // int32
-                pub const m_pBot: usize = 0x1510; // CCSBot*
-                pub const m_bBotAllowActive: usize = 0x1518; // bool
-                pub const m_nLastPickupPriority: usize = 0x151C; // int32
-                pub const m_flLastPickupPriorityTime: usize = 0x1520; // float32
-                pub const m_ArmorValue: usize = 0x1524; // int32
-                pub const m_unCurrentEquipmentValue: usize = 0x1528; // uint16
-                pub const m_unRoundStartEquipmentValue: usize = 0x152A; // uint16
-                pub const m_unFreezetimeEndEquipmentValue: usize = 0x152C; // uint16
-                pub const m_iLastWeaponFireUsercmd: usize = 0x1530; // int32
-                pub const m_bIsSpawning: usize = 0x1534; // bool
-                pub const m_iDeathFlags: usize = 0x1540; // int32
-                pub const m_bHasDeathInfo: usize = 0x1544; // bool
-                pub const m_flDeathInfoTime: usize = 0x1548; // float32
-                pub const m_vecDeathInfoOrigin: usize = 0x154C; // VectorWS
-                pub const m_vecPlayerPatchEconIndices: usize = 0x1558; // uint32[5]
-                pub const m_GunGameImmunityColor: usize = 0x156C; // Color
-                pub const m_grenadeParameterStashTime: usize = 0x1570; // GameTime_t
-                pub const m_bGrenadeParametersStashed: usize = 0x1574; // bool
-                pub const m_angStashedShootAngles: usize = 0x1578; // QAngle
-                pub const m_vecStashedGrenadeThrowPosition: usize = 0x1584; // VectorWS
-                pub const m_vecStashedGrenadeThrowPawnCenter: usize = 0x1590; // VectorWS
-                pub const m_vecStashedVelocity: usize = 0x159C; // Vector
-                pub const m_bCommittingSuicideOnTeamChange: usize = 0x15B0; // bool
-                pub const m_wasNotKilledNaturally: usize = 0x15B1; // bool
-                pub const m_fImmuneToGunGameDamageTime: usize = 0x15B4; // GameTime_t
-                pub const m_bGunGameImmunity: usize = 0x15B8; // bool
-                pub const m_fMolotovDamageTime: usize = 0x15BC; // float32
-                pub const m_angEyeAngles: usize = 0x15C0; // QAngle
+                pub const m_pBulletServices: usize = 0xE30; // CCSPlayer_BulletServices*
+                pub const m_pHostageServices: usize = 0xE38; // CCSPlayer_HostageServices*
+                pub const m_pBuyServices: usize = 0xE40; // CCSPlayer_BuyServices*
+                pub const m_pActionTrackingServices: usize = 0xE48; // CCSPlayer_ActionTrackingServices*
+                pub const m_pAimPunchServices: usize = 0xE50; // CCSPlayer_AimPunchServices*
+                pub const m_pRadioServices: usize = 0xE58; // CCSPlayer_RadioServices*
+                pub const m_pDamageReactServices: usize = 0xE60; // CCSPlayer_DamageReactServices*
+                pub const m_nCharacterDefIndex: usize = 0xE68; // uint16
+                pub const m_bHasFemaleVoice: usize = 0xE6A; // bool
+                pub const m_strVOPrefix: usize = 0xE70; // CUtlString
+                pub const m_szLastPlaceName: usize = 0xE78; // char[18]
+                pub const m_bInHostageResetZone: usize = 0xF70; // bool
+                pub const m_bInBuyZone: usize = 0xF71; // bool
+                pub const m_TouchingBuyZones: usize = 0xF78; // CUtlVector<CHandle<CBaseEntity>>
+                pub const m_bWasInBuyZone: usize = 0xF90; // bool
+                pub const m_bInHostageRescueZone: usize = 0xF91; // bool
+                pub const m_bInBombZone: usize = 0xF92; // bool
+                pub const m_bWasInHostageRescueZone: usize = 0xF93; // bool
+                pub const m_iRetakesOffering: usize = 0xF94; // int32
+                pub const m_iRetakesOfferingCard: usize = 0xF98; // int32
+                pub const m_bRetakesHasDefuseKit: usize = 0xF9C; // bool
+                pub const m_bRetakesMVPLastRound: usize = 0xF9D; // bool
+                pub const m_iRetakesMVPBoostItem: usize = 0xFA0; // int32
+                pub const m_RetakesMVPBoostExtraUtility: usize = 0xFA4; // loadout_slot_t
+                pub const m_flHealthShotBoostExpirationTime: usize = 0xFA8; // GameTime_t
+                pub const m_flLandingTimeSeconds: usize = 0xFAC; // float32
+                pub const m_bIsBuyMenuOpen: usize = 0xFB0; // bool
+                pub const m_lastLandTime: usize = 0xFE8; // GameTime_t
+                pub const m_bOnGroundLastTick: usize = 0xFEC; // bool
+                pub const m_iPlayerLocked: usize = 0xFF0; // int32
+                pub const m_flTimeOfLastInjury: usize = 0xFF8; // GameTime_t
+                pub const m_flNextSprayDecalTime: usize = 0xFFC; // GameTime_t
+                pub const m_bNextSprayDecalTimeExpedited: usize = 0x1000; // bool
+                pub const m_nRagdollDamageBone: usize = 0x1004; // int32
+                pub const m_vRagdollDamageForce: usize = 0x1008; // Vector
+                pub const m_szRagdollDamageWeaponName: usize = 0x1014; // char[64]
+                pub const m_bRagdollDamageHeadshot: usize = 0x1054; // bool
+                pub const m_vRagdollServerOrigin: usize = 0x1058; // VectorWS
+                pub const m_EconGloves: usize = 0x1068; // CEconItemView
+                pub const m_nEconGlovesChanged: usize = 0x1450; // uint8
+                pub const m_qDeathEyeAngles: usize = 0x1454; // QAngle
+                pub const m_bLeftHanded: usize = 0x1460; // bool
+                pub const m_fSwitchedHandednessTime: usize = 0x1464; // GameTime_t
+                pub const m_flViewmodelOffsetX: usize = 0x1468; // float32
+                pub const m_flViewmodelOffsetY: usize = 0x146C; // float32
+                pub const m_flViewmodelOffsetZ: usize = 0x1470; // float32
+                pub const m_flViewmodelFOV: usize = 0x1474; // float32
+                pub const m_bIsWalking: usize = 0x1478; // bool
+                pub const m_fLastGivenDefuserTime: usize = 0x147C; // float32
+                pub const m_fLastGivenBombTime: usize = 0x1480; // float32
+                pub const m_flDealtDamageToEnemyMostRecentTimestamp: usize = 0x1484; // float32
+                pub const m_iDisplayHistoryBits: usize = 0x1488; // uint32
+                pub const m_flLastAttackedTeammate: usize = 0x148C; // float32
+                pub const m_allowAutoFollowTime: usize = 0x1490; // GameTime_t
+                pub const m_bResetArmorNextSpawn: usize = 0x1494; // bool
+                pub const m_nLastKillerIndex: usize = 0x1498; // CEntityIndex
+                pub const m_entitySpottedState: usize = 0x14A0; // EntitySpottedState_t
+                pub const m_nSpotRules: usize = 0x14B8; // int32
+                pub const m_bIsScoped: usize = 0x14BC; // bool
+                pub const m_bResumeZoom: usize = 0x14BD; // bool
+                pub const m_bIsDefusing: usize = 0x14BE; // bool
+                pub const m_bIsGrabbingHostage: usize = 0x14BF; // bool
+                pub const m_iBlockingUseActionInProgress: usize = 0x14C0; // CSPlayerBlockingUseAction_t
+                pub const m_flEmitSoundTime: usize = 0x14C4; // GameTime_t
+                pub const m_bInNoDefuseArea: usize = 0x14C8; // bool
+                pub const m_iBombSiteIndex: usize = 0x14CC; // CEntityIndex
+                pub const m_nWhichBombZone: usize = 0x14D0; // int32
+                pub const m_bInBombZoneTrigger: usize = 0x14D4; // bool
+                pub const m_bWasInBombZoneTrigger: usize = 0x14D5; // bool
+                pub const m_iShotsFired: usize = 0x14D8; // int32
+                pub const m_flFlinchStack: usize = 0x14DC; // float32
+                pub const m_flVelocityModifier: usize = 0x14E0; // float32
+                pub const m_vecTotalBulletForce: usize = 0x14E4; // Vector
+                pub const m_bWaitForNoAttack: usize = 0x14F0; // bool
+                pub const m_ignoreLadderJumpTime: usize = 0x14F4; // float32
+                pub const m_bKilledByHeadshot: usize = 0x14F8; // bool
+                pub const m_LastHitBox: usize = 0x14FC; // int32
+                pub const m_pBot: usize = 0x1500; // CCSBot*
+                pub const m_bBotAllowActive: usize = 0x1508; // bool
+                pub const m_nLastPickupPriority: usize = 0x150C; // int32
+                pub const m_flLastPickupPriorityTime: usize = 0x1510; // float32
+                pub const m_ArmorValue: usize = 0x1514; // int32
+                pub const m_unCurrentEquipmentValue: usize = 0x1518; // uint16
+                pub const m_unRoundStartEquipmentValue: usize = 0x151A; // uint16
+                pub const m_unFreezetimeEndEquipmentValue: usize = 0x151C; // uint16
+                pub const m_iLastWeaponFireUsercmd: usize = 0x1520; // int32
+                pub const m_bIsSpawning: usize = 0x1524; // bool
+                pub const m_iDeathFlags: usize = 0x1530; // int32
+                pub const m_bHasDeathInfo: usize = 0x1534; // bool
+                pub const m_flDeathInfoTime: usize = 0x1538; // float32
+                pub const m_vecDeathInfoOrigin: usize = 0x153C; // VectorWS
+                pub const m_vecPlayerPatchEconIndices: usize = 0x1548; // uint32[5]
+                pub const m_GunGameImmunityColor: usize = 0x155C; // Color
+                pub const m_grenadeParameterStashTime: usize = 0x1560; // GameTime_t
+                pub const m_bGrenadeParametersStashed: usize = 0x1564; // bool
+                pub const m_angStashedShootAngles: usize = 0x1568; // QAngle
+                pub const m_vecStashedGrenadeThrowPosition: usize = 0x1574; // VectorWS
+                pub const m_vecStashedGrenadeThrowPawnCenter: usize = 0x1580; // VectorWS
+                pub const m_vecStashedVelocity: usize = 0x158C; // Vector
+                pub const m_bCommittingSuicideOnTeamChange: usize = 0x15A0; // bool
+                pub const m_wasNotKilledNaturally: usize = 0x15A1; // bool
+                pub const m_fImmuneToGunGameDamageTime: usize = 0x15A4; // GameTime_t
+                pub const m_bGunGameImmunity: usize = 0x15A8; // bool
+                pub const m_flBigHeadScale: usize = 0x15AC; // float32
+                pub const m_fMolotovDamageTime: usize = 0x15B0; // float32
+                pub const m_angEyeAngles: usize = 0x15B4; // QAngle
             }
             // Parent: CBaseEntity
             // Field count: 20
@@ -6308,19 +6280,19 @@ pub mod cs2_dumper {
             // Parent: None
             // Field count: 13
             pub mod CBaseCSGrenade {
-                pub const m_bRedraw: usize = 0x1270; // bool
-                pub const m_bIsHeldByPlayer: usize = 0x1271; // bool
-                pub const m_bPinPulled: usize = 0x1272; // bool
-                pub const m_bJumpThrow: usize = 0x1273; // bool
-                pub const m_bThrowAnimating: usize = 0x1274; // bool
-                pub const m_fThrowTime: usize = 0x1278; // GameTime_t
-                pub const m_flThrowStrength: usize = 0x127C; // float32
-                pub const m_fDropTime: usize = 0x1280; // GameTime_t
-                pub const m_fPinPullTime: usize = 0x1284; // GameTime_t
-                pub const m_bJustPulledPin: usize = 0x1288; // bool
-                pub const m_nNextHoldTick: usize = 0x128C; // GameTick_t
-                pub const m_flNextHoldFrac: usize = 0x1290; // float32
-                pub const m_hSwitchToWeaponAfterThrow: usize = 0x1294; // CHandle<CCSWeaponBase>
+                pub const m_bRedraw: usize = 0x1280; // bool
+                pub const m_bIsHeldByPlayer: usize = 0x1281; // bool
+                pub const m_bPinPulled: usize = 0x1282; // bool
+                pub const m_bJumpThrow: usize = 0x1283; // bool
+                pub const m_bThrowAnimating: usize = 0x1284; // bool
+                pub const m_fThrowTime: usize = 0x1288; // GameTime_t
+                pub const m_flThrowStrength: usize = 0x128C; // float32
+                pub const m_fDropTime: usize = 0x1290; // GameTime_t
+                pub const m_fPinPullTime: usize = 0x1294; // GameTime_t
+                pub const m_bJustPulledPin: usize = 0x1298; // bool
+                pub const m_nNextHoldTick: usize = 0x129C; // GameTick_t
+                pub const m_flNextHoldFrac: usize = 0x12A0; // float32
+                pub const m_hSwitchToWeaponAfterThrow: usize = 0x12A4; // CHandle<CCSWeaponBase>
             }
             // Parent: CBaseEntity
             // Field count: 11
@@ -6728,8 +6700,8 @@ pub mod cs2_dumper {
             // Parent: None
             // Field count: 2
             pub mod CWeaponBaseItem {
-                pub const m_bSequenceInProgress: usize = 0x1270; // bool
-                pub const m_bRedraw: usize = 0x1271; // bool
+                pub const m_bSequenceInProgress: usize = 0x1280; // bool
+                pub const m_bRedraw: usize = 0x1281; // bool
             }
             // Parent: CBaseEntity
             // Field count: 3
@@ -6805,17 +6777,17 @@ pub mod cs2_dumper {
             // Parent: None
             // Field count: 11
             pub mod CC4 {
-                pub const m_vecLastValidPlayerHeldPosition: usize = 0x12A0; // VectorWS
-                pub const m_vecLastValidDroppedPosition: usize = 0x12AC; // VectorWS
-                pub const m_bDoValidDroppedPositionCheck: usize = 0x12B8; // bool
-                pub const m_bStartedArming: usize = 0x12B9; // bool
-                pub const m_fArmedTime: usize = 0x12BC; // GameTime_t
-                pub const m_bBombPlacedAnimation: usize = 0x12C0; // bool
-                pub const m_bIsPlantingViaUse: usize = 0x12C1; // bool
-                pub const m_entitySpottedState: usize = 0x12C8; // EntitySpottedState_t
-                pub const m_nSpotRules: usize = 0x12E0; // int32
-                pub const m_bPlayedArmingBeeps: usize = 0x12E4; // bool[7]
-                pub const m_bBombPlanted: usize = 0x12EB; // bool
+                pub const m_vecLastValidPlayerHeldPosition: usize = 0x12B0; // VectorWS
+                pub const m_vecLastValidDroppedPosition: usize = 0x12BC; // VectorWS
+                pub const m_bDoValidDroppedPositionCheck: usize = 0x12C8; // bool
+                pub const m_bStartedArming: usize = 0x12C9; // bool
+                pub const m_fArmedTime: usize = 0x12CC; // GameTime_t
+                pub const m_bBombPlacedAnimation: usize = 0x12D0; // bool
+                pub const m_bIsPlantingViaUse: usize = 0x12D1; // bool
+                pub const m_entitySpottedState: usize = 0x12D8; // EntitySpottedState_t
+                pub const m_nSpotRules: usize = 0x12F0; // int32
+                pub const m_bPlayedArmingBeeps: usize = 0x12F4; // bool[7]
+                pub const m_bBombPlanted: usize = 0x12FB; // bool
             }
             // Parent: None
             // Field count: 0
@@ -8040,7 +8012,7 @@ pub mod cs2_dumper {
                 pub const m_vExtent: usize = 0x9E0; // Vector
             }
             // Parent: CBaseCombatCharacter
-            // Field count: 39
+            // Field count: 40
             pub mod CHostage {
                 pub const m_OnHostageBeginGrab: usize = 0xB38; // CEntityIOOutput
                 pub const m_OnFirstPickedUp: usize = 0xB50; // CEntityIOOutput
@@ -8072,15 +8044,16 @@ pub mod cs2_dumper {
                 pub const m_bHandsHaveBeenCut: usize = 0x2D1D; // bool
                 pub const m_hHostageGrabber: usize = 0x2D20; // CHandle<CCSPlayerPawn>
                 pub const m_fLastGrabTime: usize = 0x2D24; // GameTime_t
-                pub const m_vecPositionWhenStartedDroppingToGround: usize = 0x2D28; // VectorWS
-                pub const m_vecGrabbedPos: usize = 0x2D34; // VectorWS
-                pub const m_flRescueStartTime: usize = 0x2D40; // GameTime_t
-                pub const m_flGrabSuccessTime: usize = 0x2D44; // GameTime_t
-                pub const m_flDropStartTime: usize = 0x2D48; // GameTime_t
-                pub const m_nApproachRewardPayouts: usize = 0x2D4C; // int32
-                pub const m_nPickupEventCount: usize = 0x2D50; // int32
-                pub const m_vecSpawnGroundPos: usize = 0x2D54; // VectorWS
-                pub const m_vecHostageResetPosition: usize = 0x2D8C; // VectorWS
+                pub const m_flGrabStartTime: usize = 0x2D28; // GameTime_t
+                pub const m_vecPositionWhenStartedDroppingToGround: usize = 0x2D2C; // VectorWS
+                pub const m_vecGrabbedPos: usize = 0x2D38; // VectorWS
+                pub const m_flRescueStartTime: usize = 0x2D44; // GameTime_t
+                pub const m_flGrabSuccessTime: usize = 0x2D48; // GameTime_t
+                pub const m_flDropStartTime: usize = 0x2D4C; // GameTime_t
+                pub const m_nApproachRewardPayouts: usize = 0x2D50; // int32
+                pub const m_nPickupEventCount: usize = 0x2D54; // int32
+                pub const m_vecSpawnGroundPos: usize = 0x2D58; // VectorWS
+                pub const m_vecHostageResetPosition: usize = 0x2D90; // VectorWS
             }
             // Parent: CPointEntity
             // Field count: 5
@@ -8633,16 +8606,16 @@ pub mod cs2_dumper {
             // Parent: None
             // Field count: 10
             pub mod CCSWeaponBaseGun {
-                pub const m_zoomLevel: usize = 0x1270; // int32
-                pub const m_iBurstShotsRemaining: usize = 0x1274; // int32
-                pub const m_silencedModelIndex: usize = 0x1280; // int32
-                pub const m_inPrecache: usize = 0x1284; // bool
-                pub const m_bNeedsBoltAction: usize = 0x1285; // bool
-                pub const m_nRevolverCylinderIdx: usize = 0x1288; // int32
-                pub const m_bSkillReloadAvailable: usize = 0x128C; // bool
-                pub const m_bSkillReloadLiftedReloadKey: usize = 0x128D; // bool
-                pub const m_bSkillBoltInterruptAvailable: usize = 0x128E; // bool
-                pub const m_bSkillBoltLiftedFireKey: usize = 0x128F; // bool
+                pub const m_zoomLevel: usize = 0x1280; // int32
+                pub const m_iBurstShotsRemaining: usize = 0x1284; // int32
+                pub const m_silencedModelIndex: usize = 0x1290; // int32
+                pub const m_inPrecache: usize = 0x1294; // bool
+                pub const m_bNeedsBoltAction: usize = 0x1295; // bool
+                pub const m_nRevolverCylinderIdx: usize = 0x1298; // int32
+                pub const m_bSkillReloadAvailable: usize = 0x129C; // bool
+                pub const m_bSkillReloadLiftedReloadKey: usize = 0x129D; // bool
+                pub const m_bSkillBoltInterruptAvailable: usize = 0x129E; // bool
+                pub const m_bSkillBoltLiftedFireKey: usize = 0x129F; // bool
             }
             // Parent: None
             // Field count: 0
@@ -9147,7 +9120,7 @@ pub mod cs2_dumper {
                 pub const m_nMagnitude: usize = 0x87C; // uint32
             }
             // Parent: None
-            // Field count: 189
+            // Field count: 190
             pub mod CCSGameRules {
                 pub const m_bFreezePeriod: usize = 0xD8; // bool
                 pub const m_bWarmupPeriod: usize = 0xD9; // bool
@@ -9211,133 +9184,134 @@ pub mod cs2_dumper {
                 pub const m_iMatchStats_PlayersAlive_CT: usize = 0xAC8; // int32[30]
                 pub const m_iMatchStats_PlayersAlive_T: usize = 0xB40; // int32[30]
                 pub const m_TeamRespawnWaveTimes: usize = 0xBB8; // float32[32]
-                pub const m_flNextRespawnWave: usize = 0xC38; // GameTime_t[32]
-                pub const m_vMinimapMins: usize = 0xCB8; // VectorWS
-                pub const m_vMinimapMaxs: usize = 0xCC4; // VectorWS
-                pub const m_MinimapVerticalSectionHeights: usize = 0xCD0; // float32[8]
-                pub const m_ullLocalMatchID: usize = 0xCF0; // uint64
-                pub const m_nEndMatchMapGroupVoteTypes: usize = 0xCF8; // int32[10]
-                pub const m_nEndMatchMapGroupVoteOptions: usize = 0xD20; // int32[10]
-                pub const m_nEndMatchMapVoteWinner: usize = 0xD48; // int32
-                pub const m_iNumConsecutiveCTLoses: usize = 0xD4C; // int32
-                pub const m_iNumConsecutiveTerroristLoses: usize = 0xD50; // int32
-                pub const m_bHasHostageBeenTouched: usize = 0xD70; // bool
-                pub const m_flIntermissionStartTime: usize = 0xD74; // GameTime_t
-                pub const m_flIntermissionEndTime: usize = 0xD78; // GameTime_t
-                pub const m_bLevelInitialized: usize = 0xD7C; // bool
-                pub const m_iTotalRoundsPlayed: usize = 0xD80; // int32
-                pub const m_iUnBalancedRounds: usize = 0xD84; // int32
-                pub const m_endMatchOnRoundReset: usize = 0xD88; // bool
-                pub const m_endMatchOnThink: usize = 0xD89; // bool
-                pub const m_iNumTerrorist: usize = 0xD8C; // int32
-                pub const m_iNumCT: usize = 0xD90; // int32
-                pub const m_iNumSpawnableTerrorist: usize = 0xD94; // int32
-                pub const m_iNumSpawnableCT: usize = 0xD98; // int32
-                pub const m_arrSelectedHostageSpawnIndices: usize = 0xDA0; // CUtlVector<int32>
-                pub const m_nSpawnPointsRandomSeed: usize = 0xDB8; // int32
-                pub const m_bFirstConnected: usize = 0xDBC; // bool
-                pub const m_bCompleteReset: usize = 0xDBD; // bool
-                pub const m_bPickNewTeamsOnReset: usize = 0xDBE; // bool
-                pub const m_bScrambleTeamsOnRestart: usize = 0xDBF; // bool
-                pub const m_bSwapTeamsOnRestart: usize = 0xDC0; // bool
-                pub const m_nEndMatchTiedVotes: usize = 0xDC8; // CUtlVector<int32>
-                pub const m_bNeedToAskPlayersForContinueVote: usize = 0xDE4; // bool
-                pub const m_numQueuedMatchmakingAccounts: usize = 0xDE8; // uint32
-                pub const m_fAvgPlayerRank: usize = 0xDEC; // float32
-                pub const m_pQueuedMatchmakingReservationString: usize = 0xDF0; // char*
-                pub const m_numTotalTournamentDrops: usize = 0xDF8; // uint32
-                pub const m_numSpectatorsCountMax: usize = 0xDFC; // uint32
-                pub const m_numSpectatorsCountMaxTV: usize = 0xE00; // uint32
-                pub const m_numSpectatorsCountMaxLnk: usize = 0xE04; // uint32
-                pub const m_nCTsAliveAtFreezetimeEnd: usize = 0xE10; // int32
-                pub const m_nTerroristsAliveAtFreezetimeEnd: usize = 0xE14; // int32
-                pub const m_bForceTeamChangeSilent: usize = 0xE18; // bool
-                pub const m_bLoadingRoundBackupData: usize = 0xE19; // bool
-                pub const m_nMatchInfoShowType: usize = 0xE50; // int32
-                pub const m_flMatchInfoDecidedTime: usize = 0xE54; // float32
-                pub const mTeamDMLastWinningTeamNumber: usize = 0xE70; // int32
-                pub const mTeamDMLastThinkTime: usize = 0xE74; // float32
-                pub const m_flTeamDMLastAnnouncementTime: usize = 0xE78; // float32
-                pub const m_iAccountTerrorist: usize = 0xE7C; // int32
-                pub const m_iAccountCT: usize = 0xE80; // int32
-                pub const m_iSpawnPointCount_Terrorist: usize = 0xE84; // int32
-                pub const m_iSpawnPointCount_CT: usize = 0xE88; // int32
-                pub const m_iMaxNumTerrorists: usize = 0xE8C; // int32
-                pub const m_iMaxNumCTs: usize = 0xE90; // int32
-                pub const m_iLoserBonusMostRecentTeam: usize = 0xE94; // int32
-                pub const m_tmNextPeriodicThink: usize = 0xE98; // float32
-                pub const m_bVoiceWonMatchBragFired: usize = 0xE9C; // bool
-                pub const m_fWarmupNextChatNoticeTime: usize = 0xEA0; // float32
-                pub const m_iHostagesRescued: usize = 0xEA8; // int32
-                pub const m_iHostagesTouched: usize = 0xEAC; // int32
-                pub const m_flNextHostageAnnouncement: usize = 0xEB0; // float32
-                pub const m_bNoTerroristsKilled: usize = 0xEB4; // bool
-                pub const m_bNoCTsKilled: usize = 0xEB5; // bool
-                pub const m_bNoEnemiesKilled: usize = 0xEB6; // bool
-                pub const m_bCanDonateWeapons: usize = 0xEB7; // bool
-                pub const m_firstKillTime: usize = 0xEBC; // float32
-                pub const m_firstBloodTime: usize = 0xEC4; // float32
-                pub const m_hostageWasInjured: usize = 0xEE0; // bool
-                pub const m_hostageWasKilled: usize = 0xEE1; // bool
-                pub const m_bVoteCalled: usize = 0xEF0; // bool
-                pub const m_bServerVoteOnReset: usize = 0xEF1; // bool
-                pub const m_flVoteCheckThrottle: usize = 0xEF4; // float32
-                pub const m_bBuyTimeEnded: usize = 0xEF8; // bool
-                pub const m_nLastFreezeEndBeep: usize = 0xEFC; // int32
-                pub const m_bTargetBombed: usize = 0xF00; // bool
-                pub const m_bBombDefused: usize = 0xF01; // bool
-                pub const m_bMapHasBombZone: usize = 0xF02; // bool
-                pub const m_vecMainCTSpawnPos: usize = 0xF50; // VectorWS
-                pub const m_CTSpawnPointsMasterList: usize = 0xF60; // CUtlVector<CHandle<SpawnPoint>>
-                pub const m_TerroristSpawnPointsMasterList: usize = 0xF78; // CUtlVector<CHandle<SpawnPoint>>
-                pub const m_bRespawningAllRespawnablePlayers: usize = 0xF90; // bool
-                pub const m_iNextCTSpawnPoint: usize = 0xF94; // int32
-                pub const m_flCTSpawnPointUsedTime: usize = 0xF98; // float32
-                pub const m_iNextTerroristSpawnPoint: usize = 0xF9C; // int32
-                pub const m_flTerroristSpawnPointUsedTime: usize = 0xFA0; // float32
-                pub const m_CTSpawnPoints: usize = 0xFA8; // CUtlVector<CHandle<SpawnPoint>>
-                pub const m_TerroristSpawnPoints: usize = 0xFC0; // CUtlVector<CHandle<SpawnPoint>>
-                pub const m_bIsUnreservedGameServer: usize = 0xFD8; // bool
-                pub const m_fAutobalanceDisplayTime: usize = 0xFDC; // float32
-                pub const m_bAllowWeaponSwitch: usize = 0x1018; // bool
-                pub const m_bRoundTimeWarningTriggered: usize = 0x1019; // bool
-                pub const m_phaseChangeAnnouncementTime: usize = 0x101C; // GameTime_t
-                pub const m_fNextUpdateTeamClanNamesTime: usize = 0x1020; // float32
-                pub const m_flLastThinkTime: usize = 0x1024; // GameTime_t
-                pub const m_fAccumulatedRoundOffDamage: usize = 0x1028; // float32
-                pub const m_nShorthandedBonusLastEvalRound: usize = 0x102C; // int32
-                pub const m_nMatchAbortedEarlyReason: usize = 0x1078; // int32
-                pub const m_bHasTriggeredRoundStartMusic: usize = 0x107C; // bool
-                pub const m_bSwitchingTeamsAtRoundReset: usize = 0x107D; // bool
-                pub const m_pGameModeRules: usize = 0x1098; // CCSGameModeRules*
-                pub const m_BtGlobalBlackboard: usize = 0x10A0; // KeyValues3
-                pub const m_hPlayerResource: usize = 0x1138; // CHandle<CBaseEntity>
-                pub const m_RetakeRules: usize = 0x1140; // CRetakeGameRules
-                pub const m_arrTeamUniqueKillWeaponsMatch: usize = 0x1330; // CUtlVector<int32>[4]
-                pub const m_bTeamLastKillUsedUniqueWeaponMatch: usize = 0x1390; // bool[4]
-                pub const m_nMatchEndCount: usize = 0x13B8; // uint8
-                pub const m_nTTeamIntroVariant: usize = 0x13BC; // int32
-                pub const m_nCTTeamIntroVariant: usize = 0x13C0; // int32
-                pub const m_bTeamIntroPeriod: usize = 0x13C4; // bool
-                pub const m_fTeamIntroPeriodEnd: usize = 0x13C8; // GameTime_t
-                pub const m_bPlayedTeamIntroVO: usize = 0x13CC; // bool
-                pub const m_iRoundEndWinnerTeam: usize = 0x13D0; // int32
-                pub const m_eRoundEndReason: usize = 0x13D4; // int32
-                pub const m_bRoundEndShowTimerDefend: usize = 0x13D8; // bool
-                pub const m_iRoundEndTimerTime: usize = 0x13DC; // int32
-                pub const m_sRoundEndFunFactToken: usize = 0x13E0; // CUtlString
-                pub const m_iRoundEndFunFactPlayerSlot: usize = 0x13E8; // CPlayerSlot
-                pub const m_iRoundEndFunFactData1: usize = 0x13EC; // int32
-                pub const m_iRoundEndFunFactData2: usize = 0x13F0; // int32
-                pub const m_iRoundEndFunFactData3: usize = 0x13F4; // int32
-                pub const m_sRoundEndMessage: usize = 0x13F8; // CUtlString
-                pub const m_iRoundEndPlayerCount: usize = 0x1400; // int32
-                pub const m_bRoundEndNoMusic: usize = 0x1404; // bool
-                pub const m_iRoundEndLegacy: usize = 0x1408; // int32
-                pub const m_nRoundEndCount: usize = 0x140C; // uint8
-                pub const m_iRoundStartRoundNumber: usize = 0x1410; // int32
-                pub const m_nRoundStartCount: usize = 0x1414; // uint8
-                pub const m_flLastPerfSampleTime: usize = 0x5420; // float64
+                pub const m_nActiveMutators: usize = 0xC38; // int32
+                pub const m_flNextRespawnWave: usize = 0xC3C; // GameTime_t[32]
+                pub const m_vMinimapMins: usize = 0xCBC; // VectorWS
+                pub const m_vMinimapMaxs: usize = 0xCC8; // VectorWS
+                pub const m_MinimapVerticalSectionHeights: usize = 0xCD4; // float32[8]
+                pub const m_ullLocalMatchID: usize = 0xCF8; // uint64
+                pub const m_nEndMatchMapGroupVoteTypes: usize = 0xD00; // int32[10]
+                pub const m_nEndMatchMapGroupVoteOptions: usize = 0xD28; // int32[10]
+                pub const m_nEndMatchMapVoteWinner: usize = 0xD50; // int32
+                pub const m_iNumConsecutiveCTLoses: usize = 0xD54; // int32
+                pub const m_iNumConsecutiveTerroristLoses: usize = 0xD58; // int32
+                pub const m_bHasHostageBeenTouched: usize = 0xD78; // bool
+                pub const m_flIntermissionStartTime: usize = 0xD7C; // GameTime_t
+                pub const m_flIntermissionEndTime: usize = 0xD80; // GameTime_t
+                pub const m_bLevelInitialized: usize = 0xD84; // bool
+                pub const m_iTotalRoundsPlayed: usize = 0xD88; // int32
+                pub const m_iUnBalancedRounds: usize = 0xD8C; // int32
+                pub const m_endMatchOnRoundReset: usize = 0xD90; // bool
+                pub const m_endMatchOnThink: usize = 0xD91; // bool
+                pub const m_iNumTerrorist: usize = 0xD94; // int32
+                pub const m_iNumCT: usize = 0xD98; // int32
+                pub const m_iNumSpawnableTerrorist: usize = 0xD9C; // int32
+                pub const m_iNumSpawnableCT: usize = 0xDA0; // int32
+                pub const m_arrSelectedHostageSpawnIndices: usize = 0xDA8; // CUtlVector<int32>
+                pub const m_nSpawnPointsRandomSeed: usize = 0xDC0; // int32
+                pub const m_bFirstConnected: usize = 0xDC4; // bool
+                pub const m_bCompleteReset: usize = 0xDC5; // bool
+                pub const m_bPickNewTeamsOnReset: usize = 0xDC6; // bool
+                pub const m_bScrambleTeamsOnRestart: usize = 0xDC7; // bool
+                pub const m_bSwapTeamsOnRestart: usize = 0xDC8; // bool
+                pub const m_nEndMatchTiedVotes: usize = 0xDD0; // CUtlVector<int32>
+                pub const m_bNeedToAskPlayersForContinueVote: usize = 0xDEC; // bool
+                pub const m_numQueuedMatchmakingAccounts: usize = 0xDF0; // uint32
+                pub const m_fAvgPlayerRank: usize = 0xDF4; // float32
+                pub const m_pQueuedMatchmakingReservationString: usize = 0xDF8; // char*
+                pub const m_numTotalTournamentDrops: usize = 0xE00; // uint32
+                pub const m_numSpectatorsCountMax: usize = 0xE04; // uint32
+                pub const m_numSpectatorsCountMaxTV: usize = 0xE08; // uint32
+                pub const m_numSpectatorsCountMaxLnk: usize = 0xE0C; // uint32
+                pub const m_nCTsAliveAtFreezetimeEnd: usize = 0xE18; // int32
+                pub const m_nTerroristsAliveAtFreezetimeEnd: usize = 0xE1C; // int32
+                pub const m_bForceTeamChangeSilent: usize = 0xE20; // bool
+                pub const m_bLoadingRoundBackupData: usize = 0xE21; // bool
+                pub const m_nMatchInfoShowType: usize = 0xE58; // int32
+                pub const m_flMatchInfoDecidedTime: usize = 0xE5C; // float32
+                pub const mTeamDMLastWinningTeamNumber: usize = 0xE78; // int32
+                pub const mTeamDMLastThinkTime: usize = 0xE7C; // float32
+                pub const m_flTeamDMLastAnnouncementTime: usize = 0xE80; // float32
+                pub const m_iAccountTerrorist: usize = 0xE84; // int32
+                pub const m_iAccountCT: usize = 0xE88; // int32
+                pub const m_iSpawnPointCount_Terrorist: usize = 0xE8C; // int32
+                pub const m_iSpawnPointCount_CT: usize = 0xE90; // int32
+                pub const m_iMaxNumTerrorists: usize = 0xE94; // int32
+                pub const m_iMaxNumCTs: usize = 0xE98; // int32
+                pub const m_iLoserBonusMostRecentTeam: usize = 0xE9C; // int32
+                pub const m_tmNextPeriodicThink: usize = 0xEA0; // float32
+                pub const m_bVoiceWonMatchBragFired: usize = 0xEA4; // bool
+                pub const m_fWarmupNextChatNoticeTime: usize = 0xEA8; // float32
+                pub const m_iHostagesRescued: usize = 0xEB0; // int32
+                pub const m_iHostagesTouched: usize = 0xEB4; // int32
+                pub const m_flNextHostageAnnouncement: usize = 0xEB8; // float32
+                pub const m_bNoTerroristsKilled: usize = 0xEBC; // bool
+                pub const m_bNoCTsKilled: usize = 0xEBD; // bool
+                pub const m_bNoEnemiesKilled: usize = 0xEBE; // bool
+                pub const m_bCanDonateWeapons: usize = 0xEBF; // bool
+                pub const m_firstKillTime: usize = 0xEC4; // float32
+                pub const m_firstBloodTime: usize = 0xECC; // float32
+                pub const m_hostageWasInjured: usize = 0xEE8; // bool
+                pub const m_hostageWasKilled: usize = 0xEE9; // bool
+                pub const m_bVoteCalled: usize = 0xEF8; // bool
+                pub const m_bServerVoteOnReset: usize = 0xEF9; // bool
+                pub const m_flVoteCheckThrottle: usize = 0xEFC; // float32
+                pub const m_bBuyTimeEnded: usize = 0xF00; // bool
+                pub const m_nLastFreezeEndBeep: usize = 0xF04; // int32
+                pub const m_bTargetBombed: usize = 0xF08; // bool
+                pub const m_bBombDefused: usize = 0xF09; // bool
+                pub const m_bMapHasBombZone: usize = 0xF0A; // bool
+                pub const m_vecMainCTSpawnPos: usize = 0xF58; // VectorWS
+                pub const m_CTSpawnPointsMasterList: usize = 0xF68; // CUtlVector<CHandle<SpawnPoint>>
+                pub const m_TerroristSpawnPointsMasterList: usize = 0xF80; // CUtlVector<CHandle<SpawnPoint>>
+                pub const m_bRespawningAllRespawnablePlayers: usize = 0xF98; // bool
+                pub const m_iNextCTSpawnPoint: usize = 0xF9C; // int32
+                pub const m_flCTSpawnPointUsedTime: usize = 0xFA0; // float32
+                pub const m_iNextTerroristSpawnPoint: usize = 0xFA4; // int32
+                pub const m_flTerroristSpawnPointUsedTime: usize = 0xFA8; // float32
+                pub const m_CTSpawnPoints: usize = 0xFB0; // CUtlVector<CHandle<SpawnPoint>>
+                pub const m_TerroristSpawnPoints: usize = 0xFC8; // CUtlVector<CHandle<SpawnPoint>>
+                pub const m_bIsUnreservedGameServer: usize = 0xFE0; // bool
+                pub const m_fAutobalanceDisplayTime: usize = 0xFE4; // float32
+                pub const m_bAllowWeaponSwitch: usize = 0x1020; // bool
+                pub const m_bRoundTimeWarningTriggered: usize = 0x1021; // bool
+                pub const m_phaseChangeAnnouncementTime: usize = 0x1024; // GameTime_t
+                pub const m_fNextUpdateTeamClanNamesTime: usize = 0x1028; // float32
+                pub const m_flLastThinkTime: usize = 0x102C; // GameTime_t
+                pub const m_fAccumulatedRoundOffDamage: usize = 0x1030; // float32
+                pub const m_nShorthandedBonusLastEvalRound: usize = 0x1034; // int32
+                pub const m_nMatchAbortedEarlyReason: usize = 0x1080; // int32
+                pub const m_bHasTriggeredRoundStartMusic: usize = 0x1084; // bool
+                pub const m_bSwitchingTeamsAtRoundReset: usize = 0x1085; // bool
+                pub const m_pGameModeRules: usize = 0x10A0; // CCSGameModeRules*
+                pub const m_BtGlobalBlackboard: usize = 0x10A8; // KeyValues3
+                pub const m_hPlayerResource: usize = 0x1140; // CHandle<CBaseEntity>
+                pub const m_RetakeRules: usize = 0x1148; // CRetakeGameRules
+                pub const m_arrTeamUniqueKillWeaponsMatch: usize = 0x1338; // CUtlVector<int32>[4]
+                pub const m_bTeamLastKillUsedUniqueWeaponMatch: usize = 0x1398; // bool[4]
+                pub const m_nMatchEndCount: usize = 0x13C0; // uint8
+                pub const m_nTTeamIntroVariant: usize = 0x13C4; // int32
+                pub const m_nCTTeamIntroVariant: usize = 0x13C8; // int32
+                pub const m_bTeamIntroPeriod: usize = 0x13CC; // bool
+                pub const m_fTeamIntroPeriodEnd: usize = 0x13D0; // GameTime_t
+                pub const m_bPlayedTeamIntroVO: usize = 0x13D4; // bool
+                pub const m_iRoundEndWinnerTeam: usize = 0x13D8; // int32
+                pub const m_eRoundEndReason: usize = 0x13DC; // int32
+                pub const m_bRoundEndShowTimerDefend: usize = 0x13E0; // bool
+                pub const m_iRoundEndTimerTime: usize = 0x13E4; // int32
+                pub const m_sRoundEndFunFactToken: usize = 0x13E8; // CUtlString
+                pub const m_iRoundEndFunFactPlayerSlot: usize = 0x13F0; // CPlayerSlot
+                pub const m_iRoundEndFunFactData1: usize = 0x13F4; // int32
+                pub const m_iRoundEndFunFactData2: usize = 0x13F8; // int32
+                pub const m_iRoundEndFunFactData3: usize = 0x13FC; // int32
+                pub const m_sRoundEndMessage: usize = 0x1400; // CUtlString
+                pub const m_iRoundEndPlayerCount: usize = 0x1408; // int32
+                pub const m_bRoundEndNoMusic: usize = 0x140C; // bool
+                pub const m_iRoundEndLegacy: usize = 0x1410; // int32
+                pub const m_nRoundEndCount: usize = 0x1414; // uint8
+                pub const m_iRoundStartRoundNumber: usize = 0x1418; // int32
+                pub const m_nRoundStartCount: usize = 0x141C; // uint8
+                pub const m_flLastPerfSampleTime: usize = 0x5428; // float64
             }
             // Parent: None
             // Field count: 2
@@ -9514,39 +9488,39 @@ pub mod cs2_dumper {
                 pub const m_flPostponeFireReadyFrac: usize = 0xFA4; // float32
                 pub const m_bInReload: usize = 0xFA8; // bool
                 pub const m_nDeployTick: usize = 0xFAC; // GameTick_t
-                pub const m_flDroppedAtTime: usize = 0xFB0; // GameTime_t
-                pub const m_bIsHauledBack: usize = 0xFB8; // bool
-                pub const m_bSilencerOn: usize = 0xFB9; // bool
-                pub const m_flTimeSilencerSwitchComplete: usize = 0xFBC; // GameTime_t
-                pub const m_bStealthy: usize = 0xFC0; // bool
-                pub const m_bInSilentReloadSection: usize = 0xFC1; // bool
-                pub const m_bSilentReloadStatCounted: usize = 0xFC2; // bool
-                pub const m_bSilentReloadStatPending: usize = 0xFC3; // bool
-                pub const m_flStealthHoldStartTime: usize = 0xFC4; // GameTime_t
-                pub const m_bReloadHeldSinceStart: usize = 0xFC8; // bool
-                pub const m_flWeaponActionPlaybackRate: usize = 0xFCC; // float32
-                pub const m_iOriginalTeamNumber: usize = 0xFD0; // int32
-                pub const m_iMostRecentTeamNumber: usize = 0xFD4; // int32
-                pub const m_bDroppedNearBuyZone: usize = 0xFD8; // bool
-                pub const m_flNextAttackRenderTimeOffset: usize = 0xFDC; // float32
-                pub const m_bCanBePickedUp: usize = 0xFF0; // bool
-                pub const m_bUseCanOverrideNextOwnerTouchTime: usize = 0xFF1; // bool
-                pub const m_nextOwnerTouchTime: usize = 0xFF4; // GameTime_t
-                pub const m_nextPrevOwnerTouchTime: usize = 0xFF8; // GameTime_t
-                pub const m_nextPrevOwnerUseTime: usize = 0x1000; // GameTime_t
-                pub const m_hPrevOwner: usize = 0x1004; // CHandle<CCSPlayerPawn>
-                pub const m_nDropTick: usize = 0x1008; // GameTick_t
-                pub const m_bWasActiveWeaponWhenDropped: usize = 0x100C; // bool
-                pub const m_donated: usize = 0x102C; // bool
-                pub const m_fLastShotTime: usize = 0x1030; // GameTime_t
-                pub const m_bWasOwnedByCT: usize = 0x1034; // bool
-                pub const m_bWasOwnedByTerrorist: usize = 0x1035; // bool
-                pub const m_numRemoveUnownedWeaponThink: usize = 0x1038; // int32
-                pub const m_IronSightController: usize = 0x1090; // CIronSightController
-                pub const m_iIronSightMode: usize = 0x10A8; // int32
-                pub const m_flLastLOSTraceFailureTime: usize = 0x10AC; // GameTime_t
-                pub const m_flWatTickOffset: usize = 0x10B0; // float32
-                pub const m_flLastShakeTime: usize = 0x10C0; // GameTime_t
+                pub const m_flAttackHoldStartTime: usize = 0xFB0; // GameTime_t
+                pub const m_flDroppedAtTime: usize = 0xFB4; // GameTime_t
+                pub const m_bIsHauledBack: usize = 0xFBC; // bool
+                pub const m_bSilencerOn: usize = 0xFBD; // bool
+                pub const m_flTimeSilencerSwitchComplete: usize = 0xFC0; // GameTime_t
+                pub const m_bIsInStealthReload: usize = 0xFC4; // bool
+                pub const m_bInSilentReloadSection: usize = 0xFC5; // bool
+                pub const m_bSilentReloadStatPending: usize = 0xFC6; // bool
+                pub const m_flStealthReloadHoldStartTime: usize = 0xFC8; // GameTime_t
+                pub const m_bReloadHeldSinceStart: usize = 0xFCC; // bool
+                pub const m_flWeaponActionPlaybackRate: usize = 0xFD0; // float32
+                pub const m_iOriginalTeamNumber: usize = 0xFD4; // int32
+                pub const m_iMostRecentTeamNumber: usize = 0xFD8; // int32
+                pub const m_bDroppedNearBuyZone: usize = 0xFDC; // bool
+                pub const m_flNextAttackRenderTimeOffset: usize = 0xFE0; // float32
+                pub const m_bCanBePickedUp: usize = 0xFF8; // bool
+                pub const m_bUseCanOverrideNextOwnerTouchTime: usize = 0xFF9; // bool
+                pub const m_nextOwnerTouchTime: usize = 0xFFC; // GameTime_t
+                pub const m_nextPrevOwnerTouchTime: usize = 0x1000; // GameTime_t
+                pub const m_nextPrevOwnerUseTime: usize = 0x1008; // GameTime_t
+                pub const m_hPrevOwner: usize = 0x100C; // CHandle<CCSPlayerPawn>
+                pub const m_nDropTick: usize = 0x1010; // GameTick_t
+                pub const m_bWasActiveWeaponWhenDropped: usize = 0x1014; // bool
+                pub const m_donated: usize = 0x1034; // bool
+                pub const m_fLastShotTime: usize = 0x1038; // GameTime_t
+                pub const m_bWasOwnedByCT: usize = 0x103C; // bool
+                pub const m_bWasOwnedByTerrorist: usize = 0x103D; // bool
+                pub const m_numRemoveUnownedWeaponThink: usize = 0x1040; // int32
+                pub const m_IronSightController: usize = 0x10A0; // CIronSightController
+                pub const m_iIronSightMode: usize = 0x10B8; // int32
+                pub const m_flLastLOSTraceFailureTime: usize = 0x10BC; // GameTime_t
+                pub const m_flWatTickOffset: usize = 0x10C0; // float32
+                pub const m_flLastShakeTime: usize = 0x10D0; // GameTime_t
             }
             // Parent: CBaseClientUIEntity
             // Field count: 2
@@ -10618,8 +10592,8 @@ pub mod cs2_dumper {
             // Parent: None
             // Field count: 2
             pub mod CWeaponTaser {
-                pub const m_fFireTime: usize = 0x1290; // GameTime_t
-                pub const m_nLastAttackTick: usize = 0x1294; // int32
+                pub const m_fFireTime: usize = 0x12A0; // GameTime_t
+                pub const m_nLastAttackTick: usize = 0x12A4; // int32
             }
             // Parent: None
             // Field count: 0
@@ -10808,7 +10782,7 @@ pub mod cs2_dumper {
             // Parent: None
             // Field count: 1
             pub mod CWeaponCZ75a {
-                pub const m_bMagazineRemoved: usize = 0x1290; // bool
+                pub const m_bMagazineRemoved: usize = 0x12A0; // bool
             }
             // Parent: CTriggerPush
             // Field count: 1
