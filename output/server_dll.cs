@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-10-30 09:23:07.316567900 UTC
+// 2026-11-19 17:25:11.274421400 UTC
 
 namespace CS2Dumper.Schemas {
     // Module: server.dll
@@ -8908,7 +8908,7 @@ namespace CS2Dumper.Schemas {
             public const nint m_nMagnitude = 0x87C; // uint32
         }
         // Parent: None
-        // Field count: 190
+        // Field count: 191
         public static class CCSGameRules {
             public const nint m_bFreezePeriod = 0xD8; // bool
             public const nint m_bWarmupPeriod = 0xD9; // bool
@@ -9011,10 +9011,11 @@ namespace CS2Dumper.Schemas {
             public const nint m_numSpectatorsCountMax = 0xE04; // uint32
             public const nint m_numSpectatorsCountMaxTV = 0xE08; // uint32
             public const nint m_numSpectatorsCountMaxLnk = 0xE0C; // uint32
-            public const nint m_nCTsAliveAtFreezetimeEnd = 0xE18; // int32
-            public const nint m_nTerroristsAliveAtFreezetimeEnd = 0xE1C; // int32
-            public const nint m_bForceTeamChangeSilent = 0xE20; // bool
-            public const nint m_bLoadingRoundBackupData = 0xE21; // bool
+            public const nint m_bQueuedMatchmakingReportedRoundStatsPendingSend = 0xE18; // bool
+            public const nint m_nCTsAliveAtFreezetimeEnd = 0xE1C; // int32
+            public const nint m_nTerroristsAliveAtFreezetimeEnd = 0xE20; // int32
+            public const nint m_bForceTeamChangeSilent = 0xE24; // bool
+            public const nint m_bLoadingRoundBackupData = 0xE25; // bool
             public const nint m_nMatchInfoShowType = 0xE58; // int32
             public const nint m_flMatchInfoDecidedTime = 0xE5C; // float32
             public const nint mTeamDMLastWinningTeamNumber = 0xE78; // int32
@@ -11448,7 +11449,7 @@ namespace CS2Dumper.Schemas {
             public const nint m_cursorIDToEventID = 0x8; // CUtlHashtable<PulseCursorID_t,int32>
         }
         // Parent: CPointEntity
-        // Field count: 15
+        // Field count: 16
         public static class CMapInfo {
             public const nint m_iBuyingStatus = 0x4A8; // int32
             public const nint m_flBombRadius = 0x4AC; // float32
@@ -11465,6 +11466,7 @@ namespace CS2Dumper.Schemas {
             public const nint m_flEnvPuddleRippleDirection = 0x4CC; // float32
             public const nint m_flEnvWetnessCoverage = 0x4D0; // float32
             public const nint m_flEnvWetnessDryingAmount = 0x4D4; // float32
+            public const nint m_bFrostEnabled = 0x4D8; // bool
         }
         // Parent: CBaseEntity
         // Field count: 16
@@ -13655,7 +13657,7 @@ namespace CS2Dumper.Schemas {
         public static class CVectorExponentialMovingAverage {
         }
         // Parent: None
-        // Field count: 11
+        // Field count: 12
         //
         // Metadata:
         // MGetKV3ClassDefaults
@@ -13671,6 +13673,7 @@ namespace CS2Dumper.Schemas {
             public const nint m_flHandIKBlendInTimeSeconds = 0x28; // float32
             public const nint m_flActionBlendTimeSeconds = 0x2C; // float32
             public const nint m_flPlantingBlendTimeSeconds = 0x30; // float32
+            public const nint m_flTransitionBlendTimeSeconds = 0x34; // float32
         }
         // Parent: None
         // Field count: 4

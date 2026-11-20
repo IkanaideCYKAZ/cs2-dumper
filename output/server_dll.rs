@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-10-30 09:23:07.316567900 UTC
+// 2026-11-19 17:25:11.274421400 UTC
 
 #![allow(non_upper_case_globals, non_camel_case_types, non_snake_case, unused)]
 
@@ -9120,7 +9120,7 @@ pub mod cs2_dumper {
                 pub const m_nMagnitude: usize = 0x87C; // uint32
             }
             // Parent: None
-            // Field count: 190
+            // Field count: 191
             pub mod CCSGameRules {
                 pub const m_bFreezePeriod: usize = 0xD8; // bool
                 pub const m_bWarmupPeriod: usize = 0xD9; // bool
@@ -9223,10 +9223,11 @@ pub mod cs2_dumper {
                 pub const m_numSpectatorsCountMax: usize = 0xE04; // uint32
                 pub const m_numSpectatorsCountMaxTV: usize = 0xE08; // uint32
                 pub const m_numSpectatorsCountMaxLnk: usize = 0xE0C; // uint32
-                pub const m_nCTsAliveAtFreezetimeEnd: usize = 0xE18; // int32
-                pub const m_nTerroristsAliveAtFreezetimeEnd: usize = 0xE1C; // int32
-                pub const m_bForceTeamChangeSilent: usize = 0xE20; // bool
-                pub const m_bLoadingRoundBackupData: usize = 0xE21; // bool
+                pub const m_bQueuedMatchmakingReportedRoundStatsPendingSend: usize = 0xE18; // bool
+                pub const m_nCTsAliveAtFreezetimeEnd: usize = 0xE1C; // int32
+                pub const m_nTerroristsAliveAtFreezetimeEnd: usize = 0xE20; // int32
+                pub const m_bForceTeamChangeSilent: usize = 0xE24; // bool
+                pub const m_bLoadingRoundBackupData: usize = 0xE25; // bool
                 pub const m_nMatchInfoShowType: usize = 0xE58; // int32
                 pub const m_flMatchInfoDecidedTime: usize = 0xE5C; // float32
                 pub const mTeamDMLastWinningTeamNumber: usize = 0xE78; // int32
@@ -11660,7 +11661,7 @@ pub mod cs2_dumper {
                 pub const m_cursorIDToEventID: usize = 0x8; // CUtlHashtable<PulseCursorID_t,int32>
             }
             // Parent: CPointEntity
-            // Field count: 15
+            // Field count: 16
             pub mod CMapInfo {
                 pub const m_iBuyingStatus: usize = 0x4A8; // int32
                 pub const m_flBombRadius: usize = 0x4AC; // float32
@@ -11677,6 +11678,7 @@ pub mod cs2_dumper {
                 pub const m_flEnvPuddleRippleDirection: usize = 0x4CC; // float32
                 pub const m_flEnvWetnessCoverage: usize = 0x4D0; // float32
                 pub const m_flEnvWetnessDryingAmount: usize = 0x4D4; // float32
+                pub const m_bFrostEnabled: usize = 0x4D8; // bool
             }
             // Parent: CBaseEntity
             // Field count: 16
@@ -13867,7 +13869,7 @@ pub mod cs2_dumper {
             pub mod CVectorExponentialMovingAverage {
             }
             // Parent: None
-            // Field count: 11
+            // Field count: 12
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -13883,6 +13885,7 @@ pub mod cs2_dumper {
                 pub const m_flHandIKBlendInTimeSeconds: usize = 0x28; // float32
                 pub const m_flActionBlendTimeSeconds: usize = 0x2C; // float32
                 pub const m_flPlantingBlendTimeSeconds: usize = 0x30; // float32
+                pub const m_flTransitionBlendTimeSeconds: usize = 0x34; // float32
             }
             // Parent: None
             // Field count: 4

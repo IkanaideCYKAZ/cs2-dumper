@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-10-30 09:23:07.316567900 UTC
+// 2026-11-19 17:25:11.274421400 UTC
 
 #pragma once
 
@@ -8914,7 +8914,7 @@ namespace cs2_dumper {
                 constexpr std::ptrdiff_t m_nMagnitude = 0x87C; // uint32
             }
             // Parent: None
-            // Field count: 190
+            // Field count: 191
             namespace CCSGameRules {
                 constexpr std::ptrdiff_t m_bFreezePeriod = 0xD8; // bool
                 constexpr std::ptrdiff_t m_bWarmupPeriod = 0xD9; // bool
@@ -9017,10 +9017,11 @@ namespace cs2_dumper {
                 constexpr std::ptrdiff_t m_numSpectatorsCountMax = 0xE04; // uint32
                 constexpr std::ptrdiff_t m_numSpectatorsCountMaxTV = 0xE08; // uint32
                 constexpr std::ptrdiff_t m_numSpectatorsCountMaxLnk = 0xE0C; // uint32
-                constexpr std::ptrdiff_t m_nCTsAliveAtFreezetimeEnd = 0xE18; // int32
-                constexpr std::ptrdiff_t m_nTerroristsAliveAtFreezetimeEnd = 0xE1C; // int32
-                constexpr std::ptrdiff_t m_bForceTeamChangeSilent = 0xE20; // bool
-                constexpr std::ptrdiff_t m_bLoadingRoundBackupData = 0xE21; // bool
+                constexpr std::ptrdiff_t m_bQueuedMatchmakingReportedRoundStatsPendingSend = 0xE18; // bool
+                constexpr std::ptrdiff_t m_nCTsAliveAtFreezetimeEnd = 0xE1C; // int32
+                constexpr std::ptrdiff_t m_nTerroristsAliveAtFreezetimeEnd = 0xE20; // int32
+                constexpr std::ptrdiff_t m_bForceTeamChangeSilent = 0xE24; // bool
+                constexpr std::ptrdiff_t m_bLoadingRoundBackupData = 0xE25; // bool
                 constexpr std::ptrdiff_t m_nMatchInfoShowType = 0xE58; // int32
                 constexpr std::ptrdiff_t m_flMatchInfoDecidedTime = 0xE5C; // float32
                 constexpr std::ptrdiff_t mTeamDMLastWinningTeamNumber = 0xE78; // int32
@@ -11454,7 +11455,7 @@ namespace cs2_dumper {
                 constexpr std::ptrdiff_t m_cursorIDToEventID = 0x8; // CUtlHashtable<PulseCursorID_t,int32>
             }
             // Parent: CPointEntity
-            // Field count: 15
+            // Field count: 16
             namespace CMapInfo {
                 constexpr std::ptrdiff_t m_iBuyingStatus = 0x4A8; // int32
                 constexpr std::ptrdiff_t m_flBombRadius = 0x4AC; // float32
@@ -11471,6 +11472,7 @@ namespace cs2_dumper {
                 constexpr std::ptrdiff_t m_flEnvPuddleRippleDirection = 0x4CC; // float32
                 constexpr std::ptrdiff_t m_flEnvWetnessCoverage = 0x4D0; // float32
                 constexpr std::ptrdiff_t m_flEnvWetnessDryingAmount = 0x4D4; // float32
+                constexpr std::ptrdiff_t m_bFrostEnabled = 0x4D8; // bool
             }
             // Parent: CBaseEntity
             // Field count: 16
@@ -13661,7 +13663,7 @@ namespace cs2_dumper {
             namespace CVectorExponentialMovingAverage {
             }
             // Parent: None
-            // Field count: 11
+            // Field count: 12
             //
             // Metadata:
             // MGetKV3ClassDefaults
@@ -13677,6 +13679,7 @@ namespace cs2_dumper {
                 constexpr std::ptrdiff_t m_flHandIKBlendInTimeSeconds = 0x28; // float32
                 constexpr std::ptrdiff_t m_flActionBlendTimeSeconds = 0x2C; // float32
                 constexpr std::ptrdiff_t m_flPlantingBlendTimeSeconds = 0x30; // float32
+                constexpr std::ptrdiff_t m_flTransitionBlendTimeSeconds = 0x34; // float32
             }
             // Parent: None
             // Field count: 4
